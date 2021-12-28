@@ -1,5 +1,5 @@
 [Home](home)
 - Setup
-  - [Express](setupExpress)
-  - [Mongoose](setupMongoose)
+  - [Express](Express)
+  - [Mongoose](Mongoose)
 - folder3
