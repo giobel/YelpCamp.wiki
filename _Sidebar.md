@@ -1,5 +1,5 @@
 [Home](home)
 - Setup
-  - [setup](setup)
+  - [Setup](setup)
   - [page3](page3)
 - folder3
