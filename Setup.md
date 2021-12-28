@@ -4,4 +4,4 @@
 
 * create `.gitignore` file and add `node_modules/`
 
-* add a file `app.js`
+* add `app.js` file 
