@@ -13,3 +13,19 @@ app.get('/campgrounds/:id', async (req, res)=>{
     res.render('campgrounds/show',{campground});
 })
 ```
+- **new** page
+```js
+//parse the req.body
+app.use(express.urlencoded({extended:true}))
+
+//to be added before the show page or won't work
+app.get('/campgrounds/new', (req, res)=>{
+    res.render('campgrounds/new')
+})
+
+app.post('/campgrounds', async(req, res)=>{
+    const campground = new Campground(req.body.campground);
+    await campground.save();
+    res.redirect(`/campgrounds/${campground._id}`);
+})
+```
