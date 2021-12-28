@@ -2,13 +2,16 @@ views -> campgrounds ->
 - landing page **index.ejs**
 ```html
     <h1>All Campgrounds</h1>
+    <div>
+        <a href="/campgrounds/new">Add Campground</a>
+    </div>
     <ul>
         <% for (let camp of campgrounds) {%>
             <li><%=camp.title%>, <%=camp.location%></li>
         <%}%>
     </ul>
 ```
-- show page **show.ejs**
+- **show** page
 ```html
     <h1><%= campground.title%></h1>
     <h2><%= campground.location%></h2>
@@ -16,7 +19,7 @@ views -> campgrounds ->
     <a href="/campgrounds">All campgrounds</a>
 </footer>
 ```
-- new page **new.ejs**
+- **new** page
 ```html
     <form action="/campgrounds" method="POST">
         <div>
@@ -31,3 +34,26 @@ views -> campgrounds ->
     <a href="/campgrounds">Back</a>
 ```
 - group response content together `campground[location]`
+- **edit** page
+```html
+    <form action="/campgrounds/<%=campground._id%>/?_method=PUT" method="POST">
+        <div>
+            <label for="title">Title</label>
+            <input type="text" id="title" 
+                    name="campground[title]"
+                    value="<%=campground.title%>">
+            <label for="location">Location</label>
+            <input type="text" id="location" 
+                    name="campground[location]"
+                    value="<%=campground.location%>">
+        </div>
+        <button>Update Campground</button>
+    </form>
+    <a href="/campgrounds/<%=campground._id%>">Back to Campground</a>
+```
+-**delete** button in show page
+```html
+        <form action="/campgrounds/<%=campground._id%>/?_method=DELETE" method="POST">
+            <button>Delete</button>
+        </form>
+```
