@@ -29,3 +29,28 @@ app.post('/campgrounds', async(req, res)=>{
     res.redirect(`/campgrounds/${campground._id}`);
 })
 ```
+- **edit** page
+```js
+const methodOverride = require('method-override');
+app.use(methodOverride('_method'));
+
+app.get('/campgrounds/:id/edit', async (req, res)=>{
+    const {id} = req.params;
+    const campground = await Campground.findById(id);
+    res.render('campgrounds/edit',{campground});
+})
+
+app.put('/campgrounds/:id/', async (req, res)=>{
+    const {id} = req.params;
+    const campground = await Campground.findByIdAndUpdate(id, {...req.body.campground})
+    res.redirect(`/campgrounds/${campground._id}`)
+})
+```
+- **delete** button
+```js
+app.delete('/campgrounds/:id', async (req, res)=>{
+    const {id} = req.params;
+    await Campground.findByIdAndDelete(id);
+    res.redirect('/campgrounds');
+})
+```
