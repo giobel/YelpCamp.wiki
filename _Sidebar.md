@@ -1,5 +1,5 @@
 - folder1
-  - [page1](page1)
+  - [Home](home)
 - folder2
   - [page2](page2)
   - [page3](page3)
