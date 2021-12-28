@@ -23,17 +23,16 @@ views -> campgrounds ->
 ```html
     <form action="/campgrounds" method="POST">
         <div>
-            <label for="title">Title</label>
-            <input type="text" id="title" name="campground[title]">
-
-            <label for="location">Location</label>
-            <input type="text" id="location" name="campground[location]">
+         <label for="title">Title</label>
+         <input type="text" id="title" name="campground[title]">
+         <label for="location">Location</label>
+         <input type="text" id="location" name="campground[location]">
         </div>
         <button>Add Campground</button>
     </form>
     <a href="/campgrounds">Back</a>
 ```
-- group response content together `campground[location]`
+- Group response content together `campground[location]`
 - **edit** page
 ```html
     <form action="/campgrounds/<%=campground._id%>/?_method=PUT" method="POST">
@@ -53,7 +52,8 @@ views -> campgrounds ->
 ```
 -**delete** button in show page
 ```html
-        <form action="/campgrounds/<%=campground._id%>/?_method=DELETE" method="POST">
+        <form action="/campgrounds/<%=campground._id%>/?_method=DELETE" 
+              method="POST">
             <button>Delete</button>
         </form>
 ```
