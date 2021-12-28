@@ -73,3 +73,5 @@ seedDB().then(() =>{
     mongoose.connection.close();
 });
 ```
+- run this file only to insert data in the db
+`node seeds/index.js`
