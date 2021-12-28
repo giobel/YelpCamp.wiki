@@ -1,6 +1,5 @@
-- folder1
-  - [Home](home)
-- folder2
-  - [page2](page2)
+[Home](home)
+- Setup
+  - [setup](setup)
   - [page3](page3)
 - folder3
