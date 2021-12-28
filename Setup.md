@@ -1,0 +1,1 @@
+in empty folder run: `npm init -y`
