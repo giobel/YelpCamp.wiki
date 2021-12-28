@@ -12,6 +12,7 @@ db.once("open", () =>{
     console.log("Database connected");
 })
 
+//test db connection before seeding
 app.get('/makecamp', async (req, res) =>{
     const camp = new Campground({
         title: 'My backyard',
