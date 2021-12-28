@@ -24,7 +24,7 @@ module.exports = [
     },
 ...
 
-\\seedHelpers.js
+//seedHelpers.js
 module.exports.descriptors = [
     'Forest',
     'Ancient',
