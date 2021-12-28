@@ -35,7 +35,8 @@ views -> campgrounds ->
 - Group response content together `campground[location]`
 - **edit** page
 ```html
-    <form action="/campgrounds/<%=campground._id%>/?_method=PUT" method="POST">
+    <form action="/campgrounds/<%=campground._id%>/?_method=PUT" 
+          method="POST">
         <div>
             <label for="title">Title</label>
             <input type="text" id="title" 
@@ -52,8 +53,8 @@ views -> campgrounds ->
 ```
 -**delete** button in show page
 ```html
-        <form action="/campgrounds/<%=campground._id%>/?_method=DELETE" 
-              method="POST">
-            <button>Delete</button>
-        </form>
+   <form action="/campgrounds/<%=campground._id%>/?_method=DELETE" 
+         method="POST">
+   <button>Delete</button>
+   </form>
 ```
