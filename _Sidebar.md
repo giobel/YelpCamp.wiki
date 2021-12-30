@@ -11,3 +11,5 @@
   - [Navbar](Navbar)
   - [Footer](Footer)
   - [Images](Images)
+  - [Index Cards](Cards)
+  - [New Form](Form)
