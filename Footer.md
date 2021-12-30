@@ -6,6 +6,8 @@
 </footer>
 ```
 
-### in boilerplate.ejs
+#### in boilerplate.ejs
 
 ```html
+    <%-include('../partials/footer.ejs')%>
+```
