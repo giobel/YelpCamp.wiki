@@ -1,0 +1,2 @@
+- bootstrap 5 has removed jquery dependencies
+- copy css styles and js scripts from [bootstrap](https://getbootstrap.com/docs/5.1/getting-started/introduction/)
