@@ -9,3 +9,5 @@
   - [Boilerplate](Boilerplate)
   - [Bootstrap 5](Bootstrap5)
   - [Navbar](Navbar)
+  - [Footer](Footer)
+  - [Images](Images)
