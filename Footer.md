@@ -1,3 +1,5 @@
+- partial
+
 ```html
 <footer class="footer bg-dark py-3 mt-auto">
 <div class="container">
@@ -6,7 +8,7 @@
 </footer>
 ```
 
-#### in boilerplate.ejs
+- in boilerplate.ejs
 
 ```html
     <%-include('../partials/footer.ejs')%>
