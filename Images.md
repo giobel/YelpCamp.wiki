@@ -33,3 +33,10 @@ const seedDB = async() =>{
 - populate the database `node seeds/index.js`
 
 - update **show.ejs** to display image and description
+
+```html
+    <h1><%= campground.title%></h1>
+    <h2><%= campground.location%></h2>
+    <img src="<%= campground.image%>" alt="">
+    <p><%= campground.description%></p>
+```
