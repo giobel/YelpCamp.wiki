@@ -6,4 +6,4 @@
   - [CRUD](Crud)
   - [HTML](Html)
 - Style
-  - [Boilerplate](boilerplate)
+  - [Boilerplate](Boilerplate)
