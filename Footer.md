@@ -1,0 +1,11 @@
+```html
+<footer class="footer bg-dark py-3 mt-auto">
+<div class="container">
+    <span class="text-muted">&copy YelpCamp</span>
+</div>
+</footer>
+```
+
+### in boilerplate.ejs
+
+```html
