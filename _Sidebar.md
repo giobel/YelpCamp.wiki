@@ -13,3 +13,5 @@
   - [Images](Images)
   - [Index Cards](Cards)
   - [New Form](Form)
+  - [Edit Form](Edit)
+  - [Show Form](Show)
