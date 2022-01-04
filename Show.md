@@ -1,0 +1,24 @@
+```html
+<% layout('layouts/boilerplate') %>
+<div class="row">
+    <div class="col-6 offset-3">
+        <div class="card mb-3">
+            <img class="card-img-top" src="<%= campground.image%>" alt="Card image cap">
+            <div class="card-body">
+              <h5 class="card-title"><%= campground.title%></h5>
+              <p class="card-text"><%= campground.description%></p>
+            </div>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Location: <%= campground.location%></li>
+              <li class="list-group-item">$<%= campground.price%>/night</li>
+            </ul>
+            <div class="card-body">
+              <button class="btn btn-info" href="/campgrounds/<%=campground._id%>/edit">Edit</button>
+              <form class="d-inline" action="/campgrounds/<%=campground._id%>/?_method=DELETE" method="POST">
+                <button class="btn btn-danger">Delete</button>    
+            </form>
+            </div>
+          </div>
+    </div>
+</div>
+```
