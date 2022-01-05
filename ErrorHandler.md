@@ -16,8 +16,9 @@ app.all('*',(req, res, next)=>{
 })
 
 app.use((err, req, res, next)=>{
-    const {status = 500, message = 'Something wrong'} = err;
-    res.status(status).send(message)
+    const {status = 500} = err;
+    if (!err.message) err.message = 'Something wrong';
+    res.status(status).render('error', {err})
 })
 
 ```
@@ -44,3 +45,14 @@ class ExpressError extends Error{
 module.exports = ExpressError;
 ```
 
+- ejs template
+
+```html
+<% layout('layouts/boilerplate') %>
+
+<div class="alert alert-danger" role="alert">
+    <h4 class="alert-heading"><%= err.message %></h4>
+    <p><%= err.stack %></p>
+    
+  </div>
+```
