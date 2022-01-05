@@ -15,3 +15,7 @@
   - [New Form](Form)
   - [Edit Form](Edit)
   - [Show Form](Show)
+- Error Handling
+  - [Client Side](ClientSide)
+  - [Error Handler](ErrorHandler)
+  - [JOI](JOI)
