@@ -17,8 +17,21 @@
               <form class="d-inline" action="/campgrounds/<%=campground._id%>/?_method=DELETE" method="POST">
                 <button class="btn btn-danger">Delete</button>    
             </form>
-            </div>
+             </div>
+            <div class="card-footer text-muted">2 days ago</div>
           </div>
+          <h2>Leave a Review</h2>
+          <form class="mb-3" action="/campgrounds/<%=campground._id%>/reviews" method="POST">
+            <div class="mb-3">
+              <label class="form-label" for="rating">Rating</label>
+              <input class="form-range" type="range" min="1" max="5" name="" id="rating">
+            </div>
+            <div class="mb-3">
+              <label class="form-label" for="body">Review</label>
+              <textarea class="form-control" name="review[body]" id="body" cols="30" rows="3"></textarea>
+            </div>
+            <button class="btn btn-success">Submit</button>
+          </form>
     </div>
 </div>
 
