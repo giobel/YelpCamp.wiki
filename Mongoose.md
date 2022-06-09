@@ -34,6 +34,12 @@ const CampgroundSchema = new Schema({
     price: String,
     description: String,
     location: String
+    //there can be multiple reviews per campground -> 
+    //create their own model and only store the object id 
+    reviews: [{
+        type: Schema.Types.ObjectId,
+        ref: 'Review'
+    }]
 })
 
 module.exports = mongoose.model('Campground', CampgroundSchema);
