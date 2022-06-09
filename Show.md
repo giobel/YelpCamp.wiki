@@ -24,7 +24,7 @@
           <form class="mb-3" action="/campgrounds/<%=campground._id%>/reviews" method="POST">
             <div class="mb-3">
               <label class="form-label" for="rating">Rating</label>
-              <input class="form-range" type="range" min="1" max="5" name="" id="rating">
+              <input class="form-range" type="range" min="1" max="5" name="review[rating]" id="rating">
             </div>
             <div class="mb-3">
               <label class="form-label" for="body">Review</label>
